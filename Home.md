@@ -32,8 +32,12 @@ VlanName      - Member vlan Name
 VlanTag       - Vlan Tag Value  
 Tagged        - Is the port added as tagged to the Vlan 1 if it is tagged, 0 if it is untagged  
 
-Issues Need to Address:
+
+---------------------------------------------------------------------------------------------------------------------
+**Issues Need to Address:**
 
 1. The script works fine when number of ports in ISC vlan is just one. What if more than one port is present, how to identify the ISC port? Need to address this.
 2. The script works fine multi MLAG peer if both the peers are in same VR. If peers are in different VR, how to assign unique ISC ID for the peer. Need to address this.
 Note: Presently ISC ID is generated based on local and peer IP address.
+
+---------------------------------------------------------------------------------------------------------------------
